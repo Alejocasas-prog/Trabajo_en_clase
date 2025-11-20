@@ -23,9 +23,39 @@ def div(a: Number, b: Number) -> Number:
     return a / b
 
 
+def _parse_args():
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Calculadora básica: realiza operaciones binarias")
+    parser.add_argument("op", choices=["add", "sub", "mul", "div"], help="operación a realizar")
+    parser.add_argument("a", type=float, help="primer operando")
+    parser.add_argument("b", type=float, help="segundo operando")
+    return parser.parse_args()
+
+
+def main():
+    args = _parse_args()
+    a = args.a
+    b = args.b
+    try:
+        if args.op == "add":
+            res = add(a, b)
+        elif args.op == "sub":
+            res = sub(a, b)
+        elif args.op == "mul":
+            res = mul(a, b)
+        elif args.op == "div":
+            res = div(a, b)
+        else:
+            raise ValueError("Operación desconocida")
+    except ValueError as e:
+        print(f"Error: {e}")
+        raise
+    print(res)
+
+
 if __name__ == "__main__":
-    # Modo rápido: si se ejecuta directamente, imprimimos ejemplo
-    print("Calculadora básica: funciones add, sub, mul, div. Importa el módulo o usa la próxima versión con CLI.")
+    main()
 if __name__ == "__main__":
     # Modo rápido: si se ejecuta directamente, imprimimos ejemplo
     print("Calculadora básica: use este archivo como módulo o espere la próxima versión con CLI.")
