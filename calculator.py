@@ -1,5 +1,5 @@
 """Calculadora básica
-Funciones: add, sub, mul, div
+Funciones: add, sub, mul, div, percent
 Incluye validación simple y una interfaz CLI mínima.
 """
 
@@ -12,7 +12,11 @@ def add(a: Number, b: Number) -> Number:
     return a + b
 
 
+def sub(a: Number, b: Number) -> Number:
+    return a - b
 
+
+def mul(a: Number, b: Number) -> Number:
     return a * b
 
 
@@ -61,7 +65,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-if __name__ == "__main__":
-    # Modo rápido: si se ejecuta directamente, imprimimos ejemplo
-    print("Calculadora básica: use este archivo como módulo o espere la próxima versión con CLI.")
-
