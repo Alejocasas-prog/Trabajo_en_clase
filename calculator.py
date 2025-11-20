@@ -23,6 +23,11 @@ def div(a: Number, b: Number) -> Number:
     return a / b
 
 
+def percent(a: Number, b: Number) -> Number:
+    """Calcula el porcentaje b% de a (ej: percent(200, 10) -> 20)."""
+    return (a * b) / 100
+
+
 def _parse_args():
     import argparse
 
