@@ -1,0 +1,10 @@
+Error: Division por cero
+Traceback (most recent call last):
+  File "/home/alejandro/Documentos/Trabajo/calculator.py", line 67, in <module>
+    main()
+  File "/home/alejandro/Documentos/Trabajo/calculator.py", line 57, in main
+    res = div(a, b)
+          ^^^^^^^^^
+  File "/home/alejandro/Documentos/Trabajo/calculator.py", line 26, in div
+    raise ValueError("Division por cero")
+ValueError: Division por cero

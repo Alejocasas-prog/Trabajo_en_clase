@@ -1,0 +1,7 @@
+* f9c4823 (HEAD -> master) fix: corrige calculator.py (funciones limpias y CLI)
+* bab9c6d (origin/master) feat: agrega percent (rama-heroes)
+* b7b046f test: agrega tests unitarios, .gitignore y documentación de CONTRIBUTING (ejemplo amend)
+* 5c6be13 feat: añade interfaz CLI y validación
+* 099876f feat: agrega multiplicación y división
+* 54600d9 feat: agrega suma y resta
+* f9752ab Inicial: estructura del proyecto y README

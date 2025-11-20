@@ -1,0 +1,9 @@
+commit f9c4823d8f2773dc2d59e23240e5880121689d3b
+Author:     Alejandro <alejandro@helpdesk.local>
+AuthorDate: Wed Nov 19 19:26:02 2025 -0500
+Commit:     Alejandro <alejandro@helpdesk.local>
+CommitDate: Wed Nov 19 19:26:02 2025 -0500
+
+    fix: corrige calculator.py (funciones limpias y CLI)
+
+calculator.py

@@ -1,0 +1,2 @@
+* master                f9c4823 [origin/master: ahead 1] fix: corrige calculator.py (funciones limpias y CLI)
+  remotes/origin/master bab9c6d feat: agrega percent (rama-heroes)

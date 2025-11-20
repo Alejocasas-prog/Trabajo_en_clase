@@ -1,0 +1,13 @@
+f9c4823 HEAD@{0}: commit: fix: corrige calculator.py (funciones limpias y CLI)
+bab9c6d HEAD@{1}: checkout: moving from rama-heroes to master
+bab9c6d HEAD@{2}: checkout: moving from master to rama-heroes
+bab9c6d HEAD@{3}: merge rama-heroes: Fast-forward
+b7b046f HEAD@{4}: checkout: moving from rama-heroes to master
+bab9c6d HEAD@{5}: commit: feat: agrega percent (rama-heroes)
+b7b046f HEAD@{6}: checkout: moving from master to rama-heroes
+b7b046f HEAD@{7}: commit (amend): test: agrega tests unitarios, .gitignore y documentación de CONTRIBUTING (ejemplo amend)
+2c3b7a2 HEAD@{8}: commit: test: agrega tests unitarios y .gitignore
+5c6be13 HEAD@{9}: commit: feat: añade interfaz CLI y validación
+099876f HEAD@{10}: commit: feat: agrega multiplicación y división
+54600d9 HEAD@{11}: commit: feat: agrega suma y resta
+f9752ab HEAD@{12}: commit (initial): Inicial: estructura del proyecto y README
